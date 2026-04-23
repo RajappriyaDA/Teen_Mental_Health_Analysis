@@ -1,0 +1,9 @@
+Day1-Dataset selection and import
+
+The dataset has 1201 rows and 13 columns, so it is a medium-sized dataset.
+
+Out of 13 columns, 3 columns (Gender, Platform Usage, Social Interaction Level) are text data, and the other 10 columns are numbers.
+
+This dataset shows information about teenagers’ mental health (stress, anxiety, depression) and their daily habits like sleep and social media usage.
+
+There are no missing values and no duplicate data, so the dataset is clean and ready to use.
